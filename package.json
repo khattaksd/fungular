@@ -39,7 +39,7 @@
     "tailwindcss": "^4.1.18"
   },
   "devDependencies": {
-    "@analogjs/vite-plugin-angular": "^2.9.6",
+    "@analogjs/vite-plugin-angular": "^3.0.0",
     "@angular-devkit/architect": "^0.2202.6",
     "@angular-devkit/core": "22.2.6",
     "@angular-devkit/schematics": "22.2.6",
@@ -67,7 +67,7 @@
     "@nx/workspace": "24.0.5",
     "@playwright/test": "^1.62.1",
     "@schematics/angular": "22.2.6",
-    "@storybook/angular-vite": "^10.6.7",
+    "@storybook/angular-vite": "^10.6.9",
     "@swc-node/register": "~1.12.1",
     "@swc/core": "~1.16.22",
     "@swc/helpers": "~0.5.18",
@@ -88,7 +88,7 @@
     "tslib": "^2.3.0",
     "typescript": "6.0.3",
     "typescript-eslint": "^8.40.0",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vitest": "^5.1.0",
     "wrangler": "^4.160.1",
     "zone.js": "^0.16.2"
